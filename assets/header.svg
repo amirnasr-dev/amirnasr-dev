@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 264" role="img" aria-labelledby="title">
+  <title id="title">Amirhossein Nasr — Front-end Developer</title>
+  <defs>
+    <linearGradient id="canvas" x2="1" y2=".3">
+      <stop stop-color="#0b121e"/>
+      <stop offset="1" stop-color="#112437"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#1b969c" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#1b969c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="731" y1="132" x2="947" y2="77">
+      <stop stop-color="#51e4c2"/>
+      <stop offset=".52" stop-color="#91f6ee"/>
+      <stop offset="1" stop-color="#7cb5ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" x="7" y="4" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a2e8ff" stroke-opacity=".14"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".4" stop-color="white" stop-opacity="0"/>
+      <stop offset=".8" stop-color="white"/>
+    </linearGradient>
+    <mask id="right"><rect width="1080" height="264" fill="url(#fade)"/></mask>
+    <rect id="anchor" width="10" height="10" x="-5" y="-5" fill="#112437" stroke="#bce6ff" stroke-width="2"/>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif }
+      .prompt { font-family: Consolas, 'Liberation Mono', monospace }
+      @media (max-width: 600px) {
+        .handle { display: none }
+        .name { transform: translate(-10px, -20px) scale(1.13) }
+        .role { transform: translate(-10px, 4px) scale(1.32) }
+        .logo { transform: translate(190px, 24px) scale(.8) }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .cursor { animation: select 1.6s ease-out }
+        @keyframes select {
+          from { transform: translate(45px, 26px) }
+          70% { transform: translate(0, 0) }
+          84% { transform: translate(3px, 3px) }
+        }
+      }
+    </style>
+  </defs>
+  <rect width="1080" height="264" rx="22" fill="url(#canvas)"/>
+  <ellipse cx="842" cy="132" rx="360" ry="210" fill="url(#light)"/>
+  <rect width="1080" height="264" rx="22" fill="url(#grid)" mask="url(#right)"/>
+
+  <g transform="translate(60 0)">
+    <g class="handle">
+      <path d="M2 50l9 8-9 8m16 0h11" fill="none" stroke="#63e8cc" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="prompt" x="45" y="65" font-size="21" fill="#78ead8">amirnasr-dev</text>
+    </g>
+    <g transform="translate(-3 149)">
+      <text class="name" font-size="62" letter-spacing="-2.3" font-weight="700" fill="#f3f8ff">Amirhossein Nasr</text>
+    </g>
+    <g transform="translate(0 207)">
+      <text class="role" font-size="32" fill="#b8ccde">Front-end Developer</text>
+    </g>
+  </g>
+
+  <!-- The initials sit on a vector editing grid. -->
+  <g class="logo">
+    <path d="M615 68h465M615 196h465M711 0v264M967 0v264" stroke="#86cafa" stroke-opacity=".35" stroke-dasharray="4 6"/>
+    <rect x="711" y="68" width="256" height="128" fill="none" stroke="#86cafa" stroke-width="1.5"/>
+    <g fill="none" stroke="url(#ink)" stroke-width="19" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M731 187l55-110 55 110V77l106 110V77"/>
+    </g>
+    <path d="M752 154h68" stroke="url(#ink)" stroke-width="15"/>
+    <use href="#anchor" x="711" y="68"/>
+    <use href="#anchor" x="711" y="196"/>
+    <use href="#anchor" x="967" y="68"/>
+    <use href="#anchor" x="967" y="196"/>
+    <g transform="translate(968 198)">
+      <path class="cursor" d="M0 0l11 39 7-14 15 1Z" fill="#ffcc83" stroke="#101c29" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
