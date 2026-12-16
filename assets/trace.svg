@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <circle cx="16" cy="16" r="16" fill="#191d1f"/>
-  <path id="leaf" d="M6 22v-4q0-9 8-9h2v5q0 9-8 9H6Z" fill="#a9bd9b"/>
-  <use href="#leaf" x="10" opacity=".8"/>
-</svg>

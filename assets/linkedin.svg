@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="34" viewBox="0 0 103 34">
+  <title>LinkedIn</title>
+  <rect x=".5" y=".5" width="102" height="33" rx="9" stroke="#514678" fill="#18172d"/>
+  <g transform="translate(18 17)" fill="none" stroke="#acccff" stroke-width="1.5" stroke-linejoin="round"><rect x="-8" y="-8" width="16" height="16" rx="2" fill="#9cdfff" stroke="none"/><path stroke="#14172c" stroke-width="2.1" d="M-4-1v6M-4-5v.1M0-1v6M0 1Q5-4 5 1v4"/></g>
+  <text x="34" y="22" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ecebff">LinkedIn</text>
+</svg>

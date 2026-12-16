@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 90" role="img" aria-labelledby="title">
+  <title id="title">Trace — Open live demo</title>
+  <defs>
+    <linearGradient id="card">
+      <stop stop-color="#1b1935"/><stop offset="1" stop-color="#101122"/>
+    </linearGradient>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="685" x2="907">
+      <stop stop-color="#ab9aff"/><stop offset="1" stop-color="#7adcff"/>
+    </linearGradient>
+    <style>
+      @media (max-width: 740px) {
+        .title { transform: scale(1.2) }
+      }
+      @media (max-width: 560px) {
+        .title { transform: scale(1.55) }
+      }
+      @media (max-width: 410px) {
+        .title { transform: scale(1.88) }
+        .flow { transform: translate(-242px, -11px) scale(1.25) }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .pulse { animation: flow 4.5s ease-in-out }
+        @keyframes flow { to { stroke-dashoffset: -120 } }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="88" rx="16" fill="url(#card)" stroke="#40386c" stroke-width="2"/>
+  <g transform="translate(30 45)">
+    <g class="title">
+      <path d="M1-12h11l5 5h15v19H1Z" stroke="#7adcff" stroke-width="2.3" stroke-linejoin="round" fill="#7adcff" fill-opacity=".12"/>
+      <text x="48" y="8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#f3f4ff">Trace</text>
+      <path transform="translate(122 0)" d="M0 6 13-7M1-7h12V5" fill="none" stroke="#7adcff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g class="flow">
+    <path d="M685 45h222" stroke="#514878" stroke-width="2"/>
+    <path class="pulse" d="M685 45h222" stroke="url(#accent)" stroke-width="2" stroke-dasharray="14 46"/>
+    <g stroke="#7adcff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <g transform="translate(685 45)">
+        <circle r="24" fill="#19182f" stroke-opacity=".52"/>
+        <circle cy="-5" r="5"/><path d="M-10 10Q-9 2 0 2T10 10"/>
+      </g>
+      <g transform="translate(795 45)">
+        <circle r="24" fill="#19182f" stroke-opacity=".52"/>
+        <rect x="-9" y="-11" width="18" height="22" rx="2"/><path d="M-4-5h8M-4 0h8M-4 5h5"/>
+      </g>
+      <g transform="translate(905 45)">
+        <circle r="24" fill="#19182f" stroke-opacity=".52"/>
+        <path d="M0-11V4m-6-6 6 6 6-6M-10 5v5h20V5"/>
+      </g>
+    </g>
+  </g>
+</svg>

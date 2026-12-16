@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 90" role="img" aria-labelledby="title">
+  <title id="title">Nardone — Open live demo</title>
+  <defs>
+    <linearGradient id="card">
+      <stop stop-color="#1b1935"/><stop offset="1" stop-color="#101122"/>
+    </linearGradient>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="685" x2="907">
+      <stop stop-color="#ab9aff"/><stop offset="1" stop-color="#c7adff"/>
+    </linearGradient>
+    <style>
+      @media (max-width: 740px) {
+        .title { transform: scale(1.2) }
+      }
+      @media (max-width: 560px) {
+        .title { transform: scale(1.55) }
+      }
+      @media (max-width: 410px) {
+        .title { transform: scale(1.88) }
+        .flow { transform: translate(-242px, -11px) scale(1.25) }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .pulse { animation: flow 4.5s ease-in-out }
+        @keyframes flow { to { stroke-dashoffset: -120 } }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="88" rx="16" fill="url(#card)" stroke="#40386c" stroke-width="2"/>
+  <g transform="translate(30 45)">
+    <g class="title">
+      <path d="M1-12h11l5 5h15v19H1Z" stroke="#c7adff" stroke-width="2.3" stroke-linejoin="round" fill="#c7adff" fill-opacity=".12"/>
+      <text x="48" y="8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#f3f4ff">Nardone</text>
+      <path transform="translate(158 0)" d="M0 6 13-7M1-7h12V5" fill="none" stroke="#c7adff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g class="flow">
+    <path d="M685 45h222" stroke="#514878" stroke-width="2"/>
+    <path class="pulse" d="M685 45h222" stroke="url(#accent)" stroke-width="2" stroke-dasharray="14 46"/>
+    <g stroke="#c7adff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <g transform="translate(685 45)">
+        <circle r="24" fill="#19182f" stroke-opacity=".52"/>
+        <circle cx="-2" cy="-2" r="8"/><path d="m4 4 7 7"/>
+      </g>
+      <g transform="translate(795 45)">
+        <circle r="24" fill="#19182f" stroke-opacity=".52"/>
+        <path d="M-12-10h4l3 14h13l3-10H-7M-3 9h.5M7 9h.5" />
+      </g>
+      <g transform="translate(905 45)">
+        <circle r="24" fill="#19182f" stroke-opacity=".52"/>
+        <rect x="-12" y="-8" width="24" height="17" rx="3"/><path d="M-12-2h24M-7 4h5"/>
+      </g>
+    </g>
+  </g>
+</svg>
